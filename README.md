@@ -2,7 +2,7 @@
 
 A production-ready, full-stack e-commerce web application featuring robust authentication channels, role-based access control, a relational database core, and a dynamic shopping cart lifecycle.
 
-## >> Key Engineering Features
+## 🚀 Key Engineering Features
 
 *   **Dual-Channel Authentication**: Secured using Spring Security with integrated stateless JSON Web Tokens (JWT) for native client registration, paired alongside social authentication using OAuth 2.0 via Google Sign-In.
 *   **Relational Database Integrity**: Engineered a strict MySQL schema mapping Users to unique Carts and Cart Items, utilizing precise cascading deletion logic (`ON DELETE CASCADE`) to prevent data corruption or orphaned records during account purges.
@@ -11,7 +11,14 @@ A production-ready, full-stack e-commerce web application featuring robust authe
 
 ---
 
-## >> Tech Stack & Architecture
+### 🛡️ Core Security Architecture
+
+*   **Cryptographic Password Hashing**: Leveraged `BCryptPasswordEncoder` inside the Spring Security filter chain to securely salt and hash credentials prior to database commitment.
+*   **Stateless Access Tokens**: Implemented secure token-based authorization via JWT, embedding custom claims and verifying signature integrity on every inbound REST request.
+
+---
+
+## 🛠️ Tech Stack & Architecture
 
 *   **Frontend**: HTML5, CSS3 (Custom Flexbox layout), Vanilla JavaScript ES6
 *   **Backend**: Java, Spring Boot, Spring Security, Spring Data JPA, JWT, OAuth 2.0
@@ -23,7 +30,6 @@ A production-ready, full-stack e-commerce web application featuring robust authe
 ## 📂 Repository Structure
 
 ```text
-
 📂 amazon-clone-project/
 │
 ├── 📂 frontend/                  # Static user interface layer
@@ -37,7 +43,6 @@ A production-ready, full-stack e-commerce web application featuring robust authe
     │   ├── 📂 src/               # Code layers (Controllers, Services, Models, Repos)
     │   └── 📄 pom.xml            # Maven dependency management manifest
     └── 📄 schema.sql             # Exported database layout file from MySQL Workbench
-
 ```
 
 ---
