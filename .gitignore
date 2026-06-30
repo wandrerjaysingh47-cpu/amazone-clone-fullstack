@@ -1,0 +1,11 @@
+
+backend/**/target/
+backend/**/.idea/
+backend/**/.mvn/
+backend/**/mvnw
+backend/**/mvnw.cmd
+backend/**/*.class
+
+
+.DS_Store
+Thumbs.db

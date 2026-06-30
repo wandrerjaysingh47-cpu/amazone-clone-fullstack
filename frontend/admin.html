@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+</head>
+<body>
+
+    <h1>Add Product</h1>
+
+    <input type="text" id="name" placeholder="Product Name"><br><br>
+
+    <input type="text" id="company" placeholder="Company Name"><br><br>
+
+    <input type="text" id="link" placeholder="Product Image Link"><br><br>
+
+    <input type="number" id="price" placeholder="Price"><br><br>
+
+    <input type="number" id="quantity" placeholder="Quantity"><br><br>
+
+    <input type="text" id="image" placeholder="Image URL"><br><br>
+
+    <label>
+        Available
+        <input type="checkbox" id="available">
+    </label>
+
+    <br><br>
+
+    <button onclick="addProduct()">Add Product</button>
+    <button onclick="updateProduct()">Update Product</button>
+
+    <p id="result"></p>
+
+
+    
+    <h1>REMOVE PRODUCT</h1>
+    <input type="number" id="removeId" placeholder="Product id">
+    <button onclick="removeProduct()">Remove product</button>
+
+    <script src="admin.js"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,454 @@
+body.homepage{
+    
+    background-image: url(https://m.media-amazon.com/images/I/41jc+q+iy1L._SX1500_.jpg);
+   background-repeat: no-repeat;
+   background-size: contain;
+   background-position: center 60px;
+}
+
+#mainpage{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    justify-content: center;
+    height: fit-content;
+}
+#buttons{
+   
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(0, 0, 41);
+    border: solid;
+    width: 100%;
+    
+}
+#secondrow{
+    
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(10, 34, 56);
+    border: solid;
+    width: 100%;
+    height: 30px;
+
+}
+#nightmodebutton:hover{
+    cursor: pointer;
+}
+.highlight{
+    background-color: black;
+
+}
+#searchcontainer{
+    position: relative;
+    margin-left: 33%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+#searchbox{
+    border-style: solid;
+    padding: 10px 10px;
+    padding-left: 50px;
+    padding-right:250px ;
+    border-radius: 2.5em;
+    display: inline-block;
+    position: absolute;
+    font-weight: bold;
+     
+}
+#lens{
+    position: absolute;
+    left: 5px;
+    margin-bottom: 18px;
+    color: black;
+}
+#products{
+    padding-top: 20px;
+    margin-top: 13%;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 50px;
+    white-space: pre-line;
+    min-height: 90%;
+   
+   
+}
+
+.card{
+    border: solid;
+    position: relative;
+    background-color: white;
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+   align-items: center;
+   border-color: rgb(244, 243, 243);
+    width: 20%;
+    border-radius: 5px;
+    height:600px
+
+}
+    
+.secondrowitems{
+    color: white;
+    margin-left: 10px;
+}
+
+
+.productCompany{
+    position: absolute;
+    top: 46%;
+    font-weight: bold;
+    left :2%;
+}
+
+
+.productName{
+    position: absolute;
+    top: 50%;
+    color: rgb(0, 0, 0);
+    left: 5px;
+}
+.productPrice{
+    position: absolute;
+    top: 70%;
+    font-size: 2rem;
+    font-weight: bold;
+    left: 2%;
+}
+.stockInfo{
+    color: rgb(80, 123, 15);
+    font-size: 20px;
+    font-weight:500;
+     position: absolute;
+    top: 68%;
+    left:5px;
+}
+
+.addToCart{
+    position: absolute;
+    top: 95%;
+    border: solid;
+    border-radius: 2.5em;
+    height: 4.5%;
+    width: 98%;
+    border-color: rgb(255, 230, 0);
+    background-color: rgb(255, 230, 0);
+}
+.addToCart:hover{
+    cursor: pointer;
+    background-color:rgb(252, 172, 0) ;
+    border-color:rgb(252, 172, 0) ;
+}
+
+.image{
+    height: 40%;
+    width: 100%;
+   
+    background-size: 60%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#container{
+    min-height:90% ;
+    width: 70%;
+    border: solid;
+    
+    
+}
+#cartHeading{
+    margin-left: 20px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    
+}
+.cartCard{
+   width: 1062px;
+   height: 200px;
+   border-bottom: solid;
+   border-top: solid;
+   border-color: grey;
+   position: relative;
+}
+.cartProductName{
+    margin-left: 200px;
+    margin-right: 200px;
+}
+.cartProductPrice{
+    margin-left: 950px;
+    position: absolute;
+    bottom: 120px;
+    font-weight: bold;
+    font-size: 2rem;
+    
+}
+.cartQuantity{
+    position: absolute;
+    top: 130px;
+    left: 200px;
+    border-radius: 2.5em;
+    font-size: 20px;
+    width: 70px;
+    padding-left: 20px;
+    border-color: rgb(255, 191, 0);
+    height: 30px;
+    
+
+}
+#cartQuantity:hover{
+    background-color: rgb(255, 191, 0);
+}
+.cartImage{
+    width: 170px;
+    height:100%;
+   
+    position: absolute;
+    bottom: 0px;
+
+    background-size: 60%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.cartTotal{
+
+    font-size: larger;
+    margin-left: 90%;
+
+    
+    
+}
+
+.removeFromCart{
+    color: aqua;
+    font-size: larger;
+    margin-left: 200px;
+}
+.cartCompanyName{
+    color: red;
+    font-size: 20px;
+    font-weight: bolder;
+     margin-left: 200px;
+    margin-right: 200px;
+}
+.removeCartButton{
+    margin-left: 190px;
+    bottom:50px;
+    
+    
+}
+#searchButton{
+    position: absolute;
+    left: 250px;
+}
+.searchResult{
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    z-index: 9999;
+    font-weight: bold;
+}
+.cartQuantityCounter{
+    position: absolute;
+    border: solid;
+    left: 350px;
+    bottom: 60px;
+    width: 30px;
+    padding: 5px 20px;
+    padding-left: 40px;
+    border-radius: 2.5em;
+    border-color: orange;
+    font-weight: bold;
+    
+}
+.quantityPlusButton{
+    position: absolute;
+     left: 415px;
+    bottom: 62px;
+    font-weight: bolder;
+    font-size: larger;
+    cursor: pointer;
+}
+.quantityPlusButton:active{
+    color: red;
+}
+.checkoutButton{
+    position: absolute;
+    left:78%;
+    top: 20%;
+    background-color: rgb(255, 206, 61);
+    padding: 8px 50px;
+    border-radius: 2.5em;
+    border: none;
+}
+.checkoutButton:hover{
+    background-color:rgb(241, 197, 63) ;
+}
+.subTotal{
+    position: absolute;
+    right: 12%;
+    top: 10%;
+    
+}
+#myPopup[open]{
+display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+#myPopup{
+  
+  padding: 20px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  height: 50%;
+  width: 50%;
+  background-color: rgb(237, 253, 253);
+}
+
+#myPopup::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px); 
+}
+#placeOrderButton{
+    width: 50%;
+    padding:5px;
+    border-radius: 2.5em;
+    border: none;
+    background-color:rgb(255, 206, 61) ;
+}
+#placeOrderButton:hover{
+     background-color:rgb(241, 197, 63) ;
+}
+#loginBox{
+    height:400px;
+    width: 400px;
+    border: solid;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    border-color: gray;
+    border-radius: 2%;
+    border-width: 2px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#usernameBox{
+    width: 80%;
+    height: 30px;
+    
+}
+#passwordBox{
+    width: 80%;
+    height: 30px;
+    
+}
+#loginButton{
+    background-color:rgb(255, 206, 61);
+    border: none;
+    font-size: 15px;
+    width: 180px;
+    padding: 5px 20px;
+    border-radius: 2.5em;
+}
+#loginButton:hover{
+     background-color:rgb(241, 197, 63) ;
+}
+#loginButton:active{
+     background-color:rgb(255, 195, 15) ;
+}
+#usernameBox:hover{
+box-shadow:0px 0px 5px skyblue ;
+}
+
+#passwordBox:hover{
+box-shadow:0px 0px 5px skyblue ;
+}
+#searchButton{
+     background-color:rgb(255, 206, 61);
+    border: none;
+    font-size: 15px;
+    width: 180px;
+    padding: 5px 20px;
+    border-radius: 2.5em;
+}
+#createAccountText{
+    
+    cursor: pointer;
+    border-bottom: solid;
+}
+
+#registerBox{
+    height:400px;
+    width: 400px;
+    border: solid;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    border-color: gray;
+    border-radius: 2%;
+    border-width: 2px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#registerusernameBox{
+    width: 80%;
+    height: 30px;
+    
+}
+#registerpasswordBox{
+    width: 80%;
+    height: 30px;
+    
+}
+#registerloginButton{
+    background-color:rgb(255, 206, 61);
+    border: none;
+    font-size: 15px;
+    width: 180px;
+    padding: 5px 20px;
+    border-radius: 2.5em;
+}
+#registerloginButton:hover{
+     background-color:rgb(241, 197, 63) ;
+}
+#registerloginButton:active{
+     background-color:rgb(255, 195, 15) ;
+}
+#registerusernameBox:hover{
+box-shadow:0px 0px 5px skyblue ;
+}
+
+#registerpasswordBox:hover{
+box-shadow:0px 0px 5px skyblue ;
+}
+#adminPageLandingButtonContainer{
+    visibility: visible;
+}
